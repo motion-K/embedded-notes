@@ -25,7 +25,8 @@ features:
 
 ## 最近笔记
 
-[OLED 显存与 Page 结构](/stm32/stm32f103/OLED/oled_font)
+- [Phase 0 嵌入式 C 与 STM32 内存实战复盘](/embedded-c/phase0-review)
+- [OLED 显存与 Page 结构](/stm32/stm32f103/OLED/oled_font)
 
 ## 最近工程
 

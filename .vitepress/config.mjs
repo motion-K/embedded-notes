@@ -13,6 +13,14 @@ export default defineConfig({
     ],
 
     sidebar: [
+      /*/////////// 嵌入式 C //////////////// */
+      {
+        text: '嵌入式 C',
+        collapsed: false,
+        items: [
+          { text: 'Phase 0 实战复盘', link: '/embedded-c/phase0-review' }
+        ]
+      },
       /*/////////// 单片机  //////////////// */
       {
         text: 'STM32',
