@@ -25,6 +25,9 @@ features:
 
 ## 最近笔记
 
+- [GPIO 电平与三极管 / MOS 管开关驱动](/hardware/gpio-switch-basics)
+- [定时器 PWM 与示波器实测](/mcu/tim-pwm)
+- [UART 波形与示波器实操](/protocol/uart-oscilloscope)
 - [Phase 0 嵌入式 C 与 STM32 内存实战复盘](/embedded-c/phase0-review)
 - [OLED 显存与 Page 结构](/stm32/stm32f103/OLED/oled_font)
 

@@ -21,6 +21,22 @@ export default defineConfig({
           { text: 'Phase 0 实战复盘', link: '/embedded-c/phase0-review' }
         ]
       },
+      /*/////////// 硬件基础 //////////////// */
+      {
+        text: '硬件基础',
+        collapsed: false,
+        items: [
+          { text: 'GPIO 电平与开关驱动', link: '/hardware/gpio-switch-basics' }
+        ]
+      },
+      /*/////////// 通信协议 //////////////// */
+      {
+        text: '通信协议与仪器',
+        collapsed: false,
+        items: [
+          { text: 'UART 波形与示波器实操', link: '/protocol/uart-oscilloscope' }
+        ]
+      },
       /*/////////// 单片机  //////////////// */
       {
         text: 'STM32',
@@ -28,8 +44,9 @@ export default defineConfig({
         items: [
           { 
             text: 'STM32F103C8T6',
-            collapsed: true,
+            collapsed: false,
             items:[
+              { text: '定时器 PWM 与示波器实测', link: '/mcu/tim-pwm' },
               {
                 text:'OLED',
                 collapsed: true,
