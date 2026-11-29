@@ -19,7 +19,8 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: 'Phase 0 实战复盘', link: '/embedded-c/phase0-review' },
-          { text: '指针与复杂声明', link: '/embedded-c/pointer-declarations' }
+          { text: '指针与复杂声明', link: '/embedded-c/pointer-declarations' },
+          { text: '内存布局与高频关键字', link: '/embedded-c/memory-and-keywords' }
         ]
       },
       /*/////////// 硬件基础 //////////////// */

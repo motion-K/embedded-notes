@@ -25,6 +25,7 @@ features:
 
 ## 最近笔记
 
+- [内存布局、对齐与嵌入式高频关键字](/embedded-c/memory-and-keywords)
 - [嵌入式 C 指针与复杂声明](/embedded-c/pointer-declarations)
 - [GPIO 电平与三极管 / MOS 管开关驱动](/hardware/gpio-switch-basics)
 - [定时器 PWM 与示波器实测](/mcu/tim-pwm)
