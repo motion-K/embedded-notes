@@ -18,7 +18,8 @@ export default defineConfig({
         text: '嵌入式 C',
         collapsed: false,
         items: [
-          { text: 'Phase 0 实战复盘', link: '/embedded-c/phase0-review' }
+          { text: 'Phase 0 实战复盘', link: '/embedded-c/phase0-review' },
+          { text: '指针与复杂声明', link: '/embedded-c/pointer-declarations' }
         ]
       },
       /*/////////// 硬件基础 //////////////// */
