@@ -20,7 +20,8 @@ export default defineConfig({
         items: [
           { text: 'Phase 0 实战复盘', link: '/embedded-c/phase0-review' },
           { text: '指针与复杂声明', link: '/embedded-c/pointer-declarations' },
-          { text: '内存布局与高频关键字', link: '/embedded-c/memory-and-keywords' }
+          { text: '内存布局与高频关键字', link: '/embedded-c/memory-and-keywords' },
+          { text: '结构体位域、编译链接与环形缓冲', link: '/embedded-c/struct-link-ringbuffer' }
         ]
       },
       /*/////////// 硬件基础 //////////////// */
