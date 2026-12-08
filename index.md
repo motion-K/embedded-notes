@@ -25,6 +25,8 @@ features:
 
 ## 最近笔记
 
+- [RCC 72MHz 时钟树、SysTick 与 NVIC/EXTI 外部中断](/mcu/rcc-systick-exti)
+- [STM32 启动流程、4GB 内存映射与纯寄存器 GPIO](/mcu/startup-gpio-register)
 - [单链表实战与指针底层心法](/embedded-c/linked-list)
 - [结构体位域、编译四阶段、链接脚本与环形缓冲区](/embedded-c/struct-link-ringbuffer)
 - [内存布局、对齐与嵌入式高频关键字](/embedded-c/memory-and-keywords)

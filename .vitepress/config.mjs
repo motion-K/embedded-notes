@@ -51,6 +51,8 @@ export default defineConfig({
             collapsed: false,
             items:[
               { text: '定时器 PWM 与示波器实测', link: '/mcu/tim-pwm' },
+              { text: '启动流程、内存映射与纯寄存器 GPIO', link: '/mcu/startup-gpio-register' },
+              { text: 'RCC 72MHz、SysTick 与 NVIC/EXTI 中断', link: '/mcu/rcc-systick-exti' },
               {
                 text:'OLED',
                 collapsed: true,
