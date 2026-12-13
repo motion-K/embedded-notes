@@ -25,6 +25,7 @@ features:
 
 ## 最近笔记
 
+- [DMA 原理与串口全双工收发](/mcu/dma-uart)
 - [RCC 72MHz 时钟树、SysTick 与 NVIC/EXTI 外部中断](/mcu/rcc-systick-exti)
 - [STM32 启动流程、4GB 内存映射与纯寄存器 GPIO](/mcu/startup-gpio-register)
 - [单链表实战与指针底层心法](/embedded-c/linked-list)
