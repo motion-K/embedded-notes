@@ -30,7 +30,8 @@ export default defineConfig({
         text: '硬件基础',
         collapsed: false,
         items: [
-          { text: 'GPIO 电平与开关驱动', link: '/hardware/gpio-switch-basics' }
+          { text: 'GPIO 电平与开关驱动', link: '/hardware/gpio-switch-basics' },
+          { text: '最小系统原理图与电源开关', link: '/hardware/mcu-minimal-system-and-power' }
         ]
       },
       /*/////////// 通信协议 //////////////// */
@@ -54,6 +55,8 @@ export default defineConfig({
               { text: '启动流程、内存映射与纯寄存器 GPIO', link: '/mcu/startup-gpio-register' },
               { text: 'RCC 72MHz、SysTick 与 NVIC/EXTI 中断', link: '/mcu/rcc-systick-exti' },
               { text: 'DMA 原理与串口全双工收发', link: '/mcu/dma-uart' },
+              { text: '定时器深入与输入捕获', link: '/mcu/tim-interrupt-and-ic' },
+              { text: 'Cortex-M3 内核与异常模型', link: '/mcu/cortex-m3-core-and-exception' },
               {
                 text:'OLED',
                 collapsed: true,

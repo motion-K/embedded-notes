@@ -25,6 +25,9 @@ features:
 
 ## 最近笔记
 
+- [MCU 最小系统原理图与电源、开关电路基础](/hardware/mcu-minimal-system-and-power)
+- [Cortex-M3 内核寄存器、双栈指针与异常模型](/mcu/cortex-m3-core-and-exception)
+- [定时器深入与输入捕获](/mcu/tim-interrupt-and-ic)
 - [DMA 原理与串口全双工收发](/mcu/dma-uart)
 - [RCC 72MHz 时钟树、SysTick 与 NVIC/EXTI 外部中断](/mcu/rcc-systick-exti)
 - [STM32 启动流程、4GB 内存映射与纯寄存器 GPIO](/mcu/startup-gpio-register)
